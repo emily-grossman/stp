@@ -1,0 +1,102 @@
+[
+{
+  "model": "admin.logentry",
+  "pk": 1,
+  "fields": {
+    "action_time": "2026-06-15T14:17:48.792Z",
+    "user": "d5eb6145-298a-401d-8f7e-9374105b189f",
+    "content_type": 7,
+    "object_id": "a10641d2-0bf4-4e66-bff4-a8fed76e46b2",
+    "object_repr": "Администратор (ID: a10641d2-0bf4-4e66-bff4-a8fed76e46b2)",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 2,
+  "fields": {
+    "action_time": "2026-06-15T14:18:05.533Z",
+    "user": "d5eb6145-298a-401d-8f7e-9374105b189f",
+    "content_type": 7,
+    "object_id": "1d9f7884-3181-470d-85ba-7391d87026af",
+    "object_repr": "Администратор (ID: 1d9f7884-3181-470d-85ba-7391d87026af)",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 3,
+  "fields": {
+    "action_time": "2026-06-15T14:18:11.659Z",
+    "user": "d5eb6145-298a-401d-8f7e-9374105b189f",
+    "content_type": 8,
+    "object_id": "d5eb6145-298a-401d-8f7e-9374105b189f",
+    "object_repr": "emily@gmail.com",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Role\"]}}]"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "ckkzzlzh3dm9a34kvhixtisn6ou82i0i",
+  "fields": {
+    "session_data": ".eJxVjDsOwjAQBe_imli2Y3vXlPScIdq114SPEimfCnF3AkoB5dPMvKfqaF36bp1l6q5FHVUJwtH60LiE1HhjS4MVpEkteGsCW0xVHX4zpnyX4dveaLiMOo_DMl1ZfxS901mfxyKP0-7-HfQ091vdSmwhuOI4i6kWYBssNkvKJcaILgQy4BgxZQOJqmfjPPkQDUYGVK83kOk_4A:1wZ8Rd:E1nfJ2-8yXWY1mqHGX75yHTAvWp5Yo4TTcZg2NMVX_4",
+    "expire_date": "2026-06-29T14:37:45.220Z"
+  }
+},
+{
+  "model": "auth_core.userroleentity",
+  "pk": "1d9f7884-3181-470d-85ba-7391d87026af",
+  "fields": {
+    "type": "ADMIN"
+  }
+},
+{
+  "model": "auth_core.userroleentity",
+  "pk": "a10641d2-0bf4-4e66-bff4-a8fed76e46b2",
+  "fields": {
+    "type": "ADMIN"
+  }
+},
+{
+  "model": "auth_core.userroleentity",
+  "pk": "e03cc3b6-ffb2-4833-939d-75be9d5695e7",
+  "fields": {
+    "type": "TRAINER"
+  }
+},
+{
+  "model": "auth_core.userentity",
+  "pk": "d5eb6145-298a-401d-8f7e-9374105b189f",
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$3vq8UTthr6GKrqS8w2zoxk$lYLCmlZUBR65yjJtBgHj2seco87lawCUi+q9ybtYEVU=",
+    "last_login": "2026-06-15T14:37:45.204Z",
+    "is_superuser": true,
+    "email": "emily@gmail.com",
+    "role": "1d9f7884-3181-470d-85ba-7391d87026af",
+    "is_active": true,
+    "is_staff": true,
+    "date_joined": "2026-06-15T14:17:24.626Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth_core.userentity",
+  "pk": "e0716242-d542-4cd3-9f3d-61f43cbd3ed6",
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$qUNIAqoiVLMIV0j79wDP6F$cXaFGIDYHVz9IpfHm3Ua22ehH4piHlT8wyAOdaz5T/w=",
+    "last_login": "2026-06-15T14:36:37.311Z",
+    "is_superuser": false,
+    "email": "alice@mail.ru",
+    "role": "e03cc3b6-ffb2-4833-939d-75be9d5695e7",
+    "is_active": true,
+    "is_staff": false,
+    "date_joined": "2026-06-15T14:36:37.236Z",
+    "groups": [],
+    "user_permissions": []
+  }
+}
+]

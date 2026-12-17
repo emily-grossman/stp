@@ -1,0 +1,7 @@
+[2026-06-16 18:03:49] SUCCESS | User: emily@gmail.com | Role: ADMIN | Action: Add user | Details: Admin added user
+[2026-06-16 18:06:00] DENIED | User: alice@mail.ru | Role: TRAINER | Action: Add user | Details: Trainer can't add user
+[2026-06-16 18:16:02] SUCCESS | User: demo@test.com | Role: TRAINER | Action: REVOKE_ACCESS | Details: Account blocked. Reason: Подозрительная активность: множественные неудачные попытки входа
+[2026-06-16 18:18:35] SUCCESS | User: eric1234@yandex.ru | Role: TRAINER | Action: REVOKE_ACCESS | Details: Account blocked. Reason: Для теста
+[2026-06-16 22:40:46] SUCCESS | User: emily@gmail.com | Role: ADMIN | Action: LOGOUT | Details: 
+[2026-06-17 12:58:22] DENIED | User: test2@mail.ru | Role: TRAINER | Action: CHANGED PASSWORD | Details: Old password is incorrect
+[2026-06-17 12:59:05] SUCCESS | User: test2@mail.ru | Role: TRAINER | Action: CHANGED PASSWORD | Details: Password changed successfully

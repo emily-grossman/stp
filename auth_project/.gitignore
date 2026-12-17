@@ -1,0 +1,21 @@
+# auth_project/.gitignore
+
+# Переменные окружения с секретами
+.env
+.env.local
+.env.*
+
+# Виртуальное окружение
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyc
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
