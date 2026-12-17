@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+{% block content %}
+{% if user.is_authenticated %}
+    <h2>Добро пожаловать, {{ user.email }}! 👋</h2>
+    <p>Это ваша личная страница профиля.</p>
+    
+    <form method="post">
+        {% csrf_token %}
+        {{ form.as_p }}
+        <button type="submit">Сохранить изменения</button>
+    </form>
+    
+    <hr>
+
+    <p><strong>ID:</strong> {{ user.id }}</p>
+    <p><strong>Роль:</strong> {{ user_role }}</p>
+    <p><strong>Статус:</strong> {% if user.is_active %}✅ Активен{% else %}❌ Неактивен{% endif %}</p>
+    <p>
+        <a href="{% url 'web_auth:change_password' %}" style="color: #dc3545;">
+            🔐 Изменить пароль
+        </a>
+    </p>
+
+{% else %}
+    <div class="error">
+        <h3>🔒 Доступ запрещён</h3>
+        <p>Пожалуйста, войдите в систему, чтобы просмотреть профиль.</p>
+        <a href="{% url 'web_auth:login' %}">Войти</a>
+    </div>
+{% endif %}
+{% endblock %}

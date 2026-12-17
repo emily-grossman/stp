@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+{% block title %}Вход{% endblock %}
+{% block content %}
+<h2>Вход пользователя</h2>
+
+{% if error %}
+    <div class="error">{{ error }}</div>
+{% endif %}
+
+<form method="post">
+    {% csrf_token %}
+    {{ form.as_p }}
+    <button type="submit">Войти</button>
+</form>
+
+<p style="text-align: left; margin-top: 15px;">
+    <a href="{% url 'web_auth:register' %}" style="color: #6c757d; font-size: 14px; margin-left: 15px;">
+        Зарегистрироваться
+    </a>
+    <span style="color: #6c757d;">|</span>
+    <a href="{% url 'web_auth:password_reset' %}" style="color: #6c757d; font-size: 14px; margin-right: 15px;">
+        🔑 Забыли пароль?
+    </a>
+
+</p>
+{% endblock %}
